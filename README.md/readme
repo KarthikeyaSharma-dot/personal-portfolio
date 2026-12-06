@@ -27,6 +27,16 @@ A responsive personal portfolio website built using HTML5, CSS3 and Bootstrap 5.
 2. Open the project folder.
 3. Open `index.html` in a browser.
 
+## Project Structure
+
+personal-portfolio/
+│
+├── index.html
+├── README.md
+│
+└── css/
+    └── style.css
+
 ## Author
 
 Karthikeya Sharma

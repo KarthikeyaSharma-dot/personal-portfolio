@@ -49,6 +49,22 @@ a {
     color: #38bdf8 !important;
 }
 
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 50%;
+    bottom: 2px;
+    background-color: #38bdf8;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 80%;
+    left: 10%;
+}
+
 /* =========================
    HERO SECTION
 ========================= */
@@ -339,4 +355,112 @@ a {
     .contact-form {
         padding: 20px 15px;
     }
+}
+
+/* HERO SECTION ANIMATION */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-section .container {
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-section h1 {
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.hero-section .btn {
+    box-shadow: 0 5px 15px rgba(2, 132, 199, 0.25);
+}
+
+/* SKILL LEVEL INDICATORS */
+
+.skill-bar {
+    width: 100%;
+    height: 7px;
+    margin-top: 18px;
+    background-color: #0b1120;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+    border-radius: 10px;
+    transition: width 1s ease;
+}
+
+.cpp {
+    width: 75%;
+}
+
+.html {
+    width: 65%;
+}
+
+.css {
+    width: 55%;
+}
+
+.git {
+    width: 50%;
+}
+
+.bootstrap {
+    width: 45%;
+}
+
+.mathematics {
+    width: 80%;
+}
+
+/* PROJECT LINKS */
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #38bdf8;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.project-link:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+.project-coming-soon {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 7px 12px;
+    background-color: #263b58;
+    color: #94a3b8;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+
+/* CONTACT FORM VALIDATION */
+
+.form-control:focus:valid {
+    border-color: #22c55e;
+}
+
+.form-control:focus:invalid {
+    border-color: #ef4444;
+}
+
+.form-control:focus {
+    outline: none;
 }

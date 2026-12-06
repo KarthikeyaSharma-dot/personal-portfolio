@@ -34,6 +34,7 @@
         </div>
     </nav>
 
+    <main>
     <!-- HERO SECTION -->
     <header id="home" class="hero-section">
         <div class="container text-center">
@@ -78,185 +79,241 @@
         </div>
     </section>
 
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="section-padding skills-section">
-        <div class="container">
-            <h2 class="section-title">My Skills</h2>
+    
+<!-- SKILLS SECTION -->
+<section id="skills" class="section-padding skills-section">
+    <div class="container">
+        <h2 class="section-title">My Skills</h2>
 
-            <div class="row g-4 justify-content-center">
+        <div class="row g-4 justify-content-center">
 
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>C++</h5>
-                        <p>Programming and problem-solving</p>
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>C++</h5>
+                    <p>Programming and problem-solving</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress cpp"></div>
                     </div>
                 </div>
-
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>HTML</h5>
-                        <p>Web page structure</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>CSS</h5>
-                        <p>Web page styling</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>Git</h5>
-                        <p>Version control</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>Bootstrap</h5>
-                        <p>Responsive web design</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3">
-                    <div class="skill-card">
-                        <h5>Mathematics</h5>
-                        <p>Logical and analytical thinking</p>
-                    </div>
-                </div>
-
             </div>
-        </div>
-    </section>
 
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="section-padding">
-        <div class="container">
-            <h2 class="section-title">My Projects</h2>
-
-            <div class="row g-4">
-
-                <div class="col-md-4">
-                    <div class="project-card">
-                        <h4>Portfolio Website</h4>
-                        <p>
-                            A personal portfolio website built using
-                            HTML, CSS and Bootstrap.
-                        </p>
-                        <span class="project-tag">HTML</span>
-                        <span class="project-tag">CSS</span>
-                        <span class="project-tag">Bootstrap</span>
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>HTML</h5>
+                    <p>Web page structure</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress html"></div>
                     </div>
                 </div>
-
-                <div class="col-md-4">
-                    <div class="project-card">
-                        <h4>C++ Projects</h4>
-                        <p>
-                            A collection of programming exercises
-                            and problem-solving implementations.
-                        </p>
-                        <span class="project-tag">C++</span>
-                        <span class="project-tag">Algorithms</span>
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="project-card">
-                        <h4>Upcoming Project</h4>
-                        <p>
-                            A placeholder for a future project.
-                            More details will be added soon.
-                        </p>
-                        <span class="project-tag">Coming Soon</span>
-                    </div>
-                </div>
-
             </div>
-        </div>
-    </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section-padding contact-section">
-        <div class="container">
-            <h2 class="section-title">Contact Me</h2>
-
-            <div class="contact-form">
-                <p class="text-center mb-4">
-                    Have a question or want to connect? Send me a message.
-                </p>
-
-                <form action="#" method="get">
-
-                    <div class="mb-3">
-                        <label for="name" class="form-label">Your Name</label>
-                        <input
-                            type="text"
-                            class="form-control"
-                            id="name"
-                            name="name"
-                            placeholder="Enter your name"
-                            minlength="2"
-                            maxlength="50"
-                            required
-                        >
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>CSS</h5>
+                    <p>Web page styling</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress css"></div>
                     </div>
-
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Email Address</label>
-                        <input
-                            type="email"
-                            class="form-control"
-                            id="email"
-                            name="email"
-                            placeholder="Enter your email"
-                            required
-                        >
-                    </div>
-
-                    <div class="mb-3">
-                        <label for="subject" class="form-label">Subject</label>
-                        <input
-                            type="text"
-                            class="form-control"
-                            id="subject"
-                            name="subject"
-                            placeholder="Enter subject"
-                            maxlength="100"
-                            required
-                        >
-                    </div>
-
-                    <div class="mb-3">
-                        <label for="message" class="form-label">Message</label>
-                        <textarea
-                            class="form-control"
-                            id="message"
-                            name="message"
-                            rows="5"
-                            placeholder="Write your message"
-                            minlength="10"
-                            maxlength="1000"
-                            required
-                        ></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary w-100">
-                        Send Message
-                    </button>
-
-                </form>
-
-                <p class="form-note">
-                    Note: This is a demonstration form. It does not send
-                    messages to a server.
-                </p>
+                </div>
             </div>
-        </div>
-    </section>
 
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>Git</h5>
+                    <p>Version control</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress git"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>Bootstrap</h5>
+                    <p>Responsive web design</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress bootstrap"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <h5>Mathematics</h5>
+                    <p>Logical and analytical thinking</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress mathematics"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+   
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section-padding">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h4>Portfolio Website</h4>
+                    <p>
+                        A personal portfolio website built using
+                        HTML, CSS and Bootstrap.
+                    </p>
+
+                    <span class="project-tag">HTML</span>
+                    <span class="project-tag">CSS</span>
+                    <span class="project-tag">Bootstrap</span>
+
+                    <a href="https://github.com/" target="_blank"
+                       rel="noopener noreferrer" class="project-link">
+                        View Project →
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h4>C++ Projects</h4>
+                    <p>
+                        A collection of programming exercises
+                        and problem-solving implementations.
+                    </p>
+
+                    <span class="project-tag">C++</span>
+                    <span class="project-tag">Algorithms</span>
+
+                    <a href="https://github.com/" target="_blank"
+                       rel="noopener noreferrer" class="project-link">
+                        View Project →
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <h4>Upcoming Project</h4>
+                    <p>
+                        A placeholder for a future project.
+                        More details will be added soon.
+                    </p>
+
+                    <span class="project-tag">Coming Soon</span>
+
+                    <span class="project-coming-soon">
+                        Coming Soon
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+   
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-padding contact-section">
+    <div class="container">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-form">
+            <p class="text-center mb-4">
+                Have a question or want to connect? Send me a message.
+            </p>
+
+            <form action="#" method="get">
+
+                <div class="mb-3">
+                    <label for="name" class="form-label">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="50"
+                        pattern="[A-Za-z ]+"
+                        title="Please enter letters and spaces only."
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label for="subject" class="form-label">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter subject"
+                        minlength="3"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">
+                        Message
+                    </label>
+
+                    <textarea
+                        class="form-control"
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message"
+                        minlength="10"
+                        maxlength="1000"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p class="form-note">
+                This is a demonstration form. Messages are not sent
+                to a server yet.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+    </main>
     <!-- FOOTER -->
     <footer class="footer text-center">
         <div class="container">
