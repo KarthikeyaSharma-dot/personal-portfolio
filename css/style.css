@@ -382,3 +382,45 @@ a {
 .hero-section .btn {
     box-shadow: 0 5px 15px rgba(2, 132, 199, 0.25);
 }
+
+/* SKILL LEVEL INDICATORS */
+
+.skill-bar {
+    width: 100%;
+    height: 7px;
+    margin-top: 18px;
+    background-color: #0b1120;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+    border-radius: 10px;
+    transition: width 1s ease;
+}
+
+.cpp {
+    width: 75%;
+}
+
+.html {
+    width: 65%;
+}
+
+.css {
+    width: 55%;
+}
+
+.git {
+    width: 50%;
+}
+
+.bootstrap {
+    width: 45%;
+}
+
+.mathematics {
+    width: 80%;
+}
