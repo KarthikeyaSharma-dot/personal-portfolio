@@ -356,3 +356,29 @@ a {
         padding: 20px 15px;
     }
 }
+
+/* HERO SECTION ANIMATION */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-section .container {
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-section h1 {
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.hero-section .btn {
+    box-shadow: 0 5px 15px rgba(2, 132, 199, 0.25);
+}
